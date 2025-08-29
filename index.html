@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev and Design 2025 Practice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header"></div>
+      <div class="form-content">
+        <h2>Dev and Design 2025 Practice</h2>
+        <p>
+          Hello!!! Please fill out the form below to secure your spot.<br />
+          We look forward to seeing you!
+        </p>
+
+        <form>
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your full name" />
+
+          <label>Email Address</label>
+          <input type="email" placeholder="name@email.com" />
+
+          <label>Select Your Session</label>
+          <select>
+            <option>---Select a session---</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+
+          <label>Preferred Date</label>
+          <input type="date" />
+
+          <label>Dietary Restrictions</label>
+          <textarea
+            placeholder="Kindly type any dietary restrictions here"
+          ></textarea>
+
+          <label for="experience"
+            ><h3>
+              What's your experience level in frontend engineering?
+            </h3></label
+          >
+          <div class="radio-group">
+            <label><input type="radio" name="experience" /> Beginner</label>
+            <label><input type="radio" name="experience" /> Intermediate</label>
+            <label><input type="radio" name="experience" /> Professional</label>
+          </div>
+
+          <label for="learn"
+            ><h3>What do you want to learn in this bootcamp?</h3></label
+          >
+          <p class="note">Please select at least 2 options</p>
+          <div class="checkbox-group">
+            <label><input type="checkbox" /> UX Design</label>
+            <label><input type="checkbox" /> Frontend Development</label>
+            <label><input type="checkbox" /> Backend Development</label>
+            <label><input type="checkbox" /> Cybersecurity</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Register for Event
+          </button>
+          <button type="reset" class="btn btn-secondary">Reset Form</button>
+        </form>
+      </div>
+
+      <div class="footer">
+        <img src="./pp.jpg" alt="profile picture" />
+        <p>This form was created by <br />Donald Ojimba</p>
+      </div>
+    </div>
+  </body>
+</html>
